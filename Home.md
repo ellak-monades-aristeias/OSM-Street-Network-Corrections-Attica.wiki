@@ -32,3 +32,7 @@ Please routinely explain in your course that QGIS is free and open source softwa
 Contact:
 Γιάννης Δαφέρμος
 jdafermos@yahoo.gr
+
+
+
+Βελτιστοποίηση της κατηγοριοποίησης έγινε για όλα τα τόξα συνδέσεων (Rform = '9', '12') και για τις κατηγορίες Rclass = '1', '2', '3', '4'.
