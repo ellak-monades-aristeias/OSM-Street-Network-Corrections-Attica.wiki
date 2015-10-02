@@ -44,16 +44,9 @@
 
 Σημειώνεται ότι το τελικό παραδοτέο shapefile διορθωμένων αξόνων του ελλαδικού χώρου του έργου "Επεξεργασία δεδομένων του OpenStreetMap Project για χρήση από εφαρμογές GIS - ΜΕΡΟΣ Β’: Επέκταση στην υπόλοιπη Ελλάδα", αντικαθιστά κάθε άλλο παραδοτέο shapefile τόσο του Μέρους Α' όσο και του Μέρους Β'.
 
-Δείτε το χρονοδιάγραμμα του έργου [εδώ](Χρονοδιάγραμμα)
+Δείτε το [χρονοδιάγραμμα του έργου](Χρονοδιάγραμμα) και τα [στοιχεία επικοινωνίας](Contact).
 
 ### Acknowledgements
 * Map data from OpenStreetMap, ODbL 1.0, © OpenStreetMap contributors
 * OSM map data downloaded from Geofabrik, © 2014 Geofabrik GmbH Karlsruhe
 * QGIS used for data processing (www.qgis.org), free and open source software
-
-### Επικοινωνία:
-Γιάννης Δαφέρμος
-
-Αγρονόμος-Τοπογράφος Μηχανικός, GIS Specialist
-
-e-mail: jdafermos@yahoo.gr
