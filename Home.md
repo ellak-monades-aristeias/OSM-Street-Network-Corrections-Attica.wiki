@@ -42,7 +42,7 @@
 
 Δείτε επίσης το [χρονοδιάγραμμα του έργου](Timetable) και τα [στοιχεία επικοινωνίας](Contact).
 
-### Acknowledgements
+###Πηγές - Acknowledgements
 * Map data from [OpenStreetMap](https://www.openstreetmap.org/), ODbL 1.0, © OpenStreetMap contributors
 * OSM map data downloaded from [Geofabrik](http://download.geofabrik.de/), © 2014 Geofabrik GmbH Karlsruhe
 * [QGIS](http://www.qgis.org/) used for data processing, free and open source software
