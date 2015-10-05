@@ -36,7 +36,7 @@
 * Roads_corrected_wgs84_attiki.7z: _Διορθωμένοι άξονες Αττικής σε WGS'84_
 * Roads_qgis_proposed_style_for_rclass.qml: _Προτεινόμενο style για τους οδικούς άξονες στο QGIS_
 
-Οι εργασίες έγιναν μέσα σε περιβάλλον [QGIS](http://www.qgis.org/), ελαχιστοποιώντας κατά το δυνατόν τη χειρωνακτική εργασία. Βελτιστοποίηση της κατηγοριοποίησης έγινε για όλα τα τόξα συνδέσεων (_Rform = '9', '12'_) καθώς και για τις κεντρικότερες κατηγορίες οδών (_Rclass = '1', '2', '3', '4'_).
+Οι εργασίες έγιναν μέσα σε περιβάλλον [QGIS](http://www.qgis.org/), ελαχιστοποιώντας κατά το δυνατόν τη χειρωνακτική εργασία. Βελτιστοποίηση της κατηγοριοποίησης έγινε για όλα τα τόξα συνδέσεων (_Rform = '9', '12'_) καθώς και για τις κεντρικότερες κατηγορίες του οδικού δικτύου (_Rclass = '1', '2', '3', '4'_).
 
 Σημειώνεται ότι το **τελικό παραδοτέο shapefile** διορθωμένων αξόνων του ελλαδικού χώρου **του έργου** "Επεξεργασία δεδομένων του OpenStreetMap Project για χρήση από εφαρμογές GIS - **ΜΕΡΟΣ Β’: Επέκταση στην υπόλοιπη Ελλάδα**", εμπεριέχει τα στοιχεία κάθε άλλου παραδοτέου shapefile τόσο του Μέρους Α' όσο και του Μέρους Β' και **προτείνεται η χρήση αυτού** έναντι των υπολοίπων.
 
@@ -46,4 +46,4 @@
 * Map data from [OpenStreetMap](https://www.openstreetmap.org/), ODbL 1.0, © OpenStreetMap contributors
 * OSM map data downloaded from [Geofabrik](http://download.geofabrik.de/), © 2014 Geofabrik GmbH Karlsruhe
 * [QGIS](http://www.qgis.org/) used for data processing, free and open source software
-* [National Cadastre - Εθνικό Κτηματολόγιο](http://gis.ktimanet.gr/wms/ktbasemap/default.aspx) and [Google](https://www.google.gr/maps/) used for viewing aerial imagery
+* [National Cadastre - Εθνικό Κτηματολόγιο](http://gis.ktimanet.gr/wms/ktbasemap/default.aspx) and [Google Maps / Earth](https://www.google.gr/maps/) used for viewing aerial imagery
