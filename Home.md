@@ -35,6 +35,7 @@
 * Roads_corrected_ggrs87_attiki.7z: _Διορθωμένοι άξονες Αττικής σε ΕΓΣΑ'87_
 * Roads_corrected_wgs84_attiki.7z: _Διορθωμένοι άξονες Αττικής σε WGS'84_
 * Roads_qgis_proposed_style_for_rclass.qml: _Προτεινόμενο style για τους οδικούς άξονες στο QGIS_
+* Script_Convert_Greek_to_Latin_ELOT743.7z: _Οδηγίες εγκατάστασης του script "Convert Greek to Latin (ELOT743)" για QGIS_
 
 Οι εργασίες έγιναν μέσα σε περιβάλλον [QGIS](http://www.qgis.org/), ελεύθερου open-source λογισμικού, ελαχιστοποιώντας κατά το δυνατόν τη χειρωνακτική εργασία. Βελτιστοποίηση της κατηγοριοποίησης έγινε για όλα τα τόξα συνδέσεων (_Rform = '9', '12'_) καθώς και για τις κεντρικότερες κατηγορίες του οδικού δικτύου (_Rclass = '1', '2', '3', '4'_).
 
