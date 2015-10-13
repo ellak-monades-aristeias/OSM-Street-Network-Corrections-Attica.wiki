@@ -34,12 +34,12 @@
   * OSM_Road_Type_Replacements.dbf: _Πίνακας αντικατάστασης του πεδίου "Type" σε μορφή dbf_
   * Roads_qgis_proposed_style_for_rclass.qml: _Προτεινόμενο style για τους οδικούς άξονες στο QGIS_
 
-       Τα παραπάνω αρχεία δημοσιεύονται υπό την άδεια: **CC-BY-SA 4.0**
+       Τα παραπάνω αρχεία δημοσιεύονται υπό την άδεια: _CC-BY-SA 4.0_
 
-* OSM_Geofabrik_greece_2015_09_10.shp.zip: _Πρωτογενή δεδομένα OSM από το Geofabrik_ (**ODbL 1.0**)
-* Roads_corrected_ggrs87_attiki.7z: _Διορθωμένοι άξονες Αττικής σε ΕΓΣΑ'87_ (**ODbL 1.0**)
-* Roads_corrected_wgs84_attiki.7z: _Διορθωμένοι άξονες Αττικής σε WGS'84_ (**ODbL 1.0**)
-* Script_Convert_Greek_to_Latin_ELOT743.7z: _Custom script "Convert Greek to Latin (ELOT743)" για QGIS με οδηγίες εγκατάστασης & χρήσης_ (**EUPL 1.1**)
+* OSM_Geofabrik_greece_2015_09_10.shp.zip: _Πρωτογενή δεδομένα OSM από το Geofabrik (ODbL 1.0)_
+* Roads_corrected_ggrs87_attiki.7z: _Διορθωμένοι άξονες Αττικής σε ΕΓΣΑ'87 (ODbL 1.0)_
+* Roads_corrected_wgs84_attiki.7z: _Διορθωμένοι άξονες Αττικής σε WGS'84 (ODbL 1.0)_
+* Script_Convert_Greek_to_Latin_ELOT743.7z: _Custom script "Convert Greek to Latin (ELOT743)" για QGIS με οδηγίες εγκατάστασης & χρήσης (EUPL 1.1)_
 
 Οι εργασίες έγιναν μέσα σε περιβάλλον [QGIS](http://www.qgis.org/), ελεύθερου open-source λογισμικού, ελαχιστοποιώντας κατά το δυνατόν τη χειρωνακτική εργασία. Βελτιστοποίηση της κατηγοριοποίησης έγινε για όλα τα τόξα συνδέσεων (_Rform = '9', '12'_) καθώς και για τις κεντρικότερες κατηγορίες του οδικού δικτύου (_Rclass = '1', '2', '3', '4'_).
 
