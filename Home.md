@@ -27,7 +27,7 @@
 ###Παραδοτέα Αρχεία
 Μπορείτε να [κατεβάσετε από εδώ τα παραδοτέα αρχεία](https://www.dropbox.com/sh/gnx81f1zytrbfdq/AACqHRXdpPdOy_GUzlT91JXGa?dl=0) του έργου "Επεξεργασία δεδομένων του OpenStreetMap Project για χρήση από εφαρμογές GIS - Μέρος Α' Πιλοτική Εφαρμογή στην Περιφέρεια Αττικής (πλην Νήσων)":
 
-* OSM_Street_Network_Corrections_Reports.7z: _Αρχείο που περιέχει τα_:
+* OSM_Street_Network_Corrections_Reports.7z:
   * Διαδικασία_ Διορθώσεων_ OSM_QGIS.pdf: _Λεπτομερής καταγραφή των εργασιών_
   * OSM_Field_Metadata.pdf: _Στοιχεία των πεδίων περιγραφικών χαρακτηριστικών_
   * OSM_Road_Type_Replacements.pdf: _Πίνακας αντικατάστασης του πεδίου "Type" σε μορφή pdf_
