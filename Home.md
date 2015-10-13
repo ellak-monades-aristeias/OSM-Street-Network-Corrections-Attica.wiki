@@ -28,7 +28,7 @@
 Μπορείτε να [κατεβάσετε από εδώ τα παραδοτέα αρχεία](https://www.dropbox.com/sh/gnx81f1zytrbfdq/AACqHRXdpPdOy_GUzlT91JXGa?dl=0) του έργου "Επεξεργασία δεδομένων του OpenStreetMap Project για χρήση από εφαρμογές GIS - Μέρος Α' Πιλοτική Εφαρμογή στην Περιφέρεια Αττικής (πλην Νήσων)":
 
 * OSM_Street_Network_Corrections_Reports.7z:
-  * Διαδικασία_ Διορθώσεων_ OSM_QGIS.pdf: _Λεπτομερής καταγραφή των εργασιών_
+  * Διαδικασία_ Διορθώσεων_ OSM_QGIS.pdf: _Λεπτομερής καταγραφή διαδικασίας & εργασιών_
   * OSM_Field_Metadata.pdf: _Στοιχεία των πεδίων περιγραφικών χαρακτηριστικών_
   * OSM_Road_Type_Replacements.pdf: _Πίνακας αντικατάστασης του πεδίου "Type" σε μορφή pdf_
   * OSM_Road_Type_Replacements.dbf: _Πίνακας αντικατάστασης του πεδίου "Type" σε μορφή dbf_
@@ -37,8 +37,8 @@
        Τα παραπάνω αρχεία δημοσιεύονται υπό την άδεια: _CC-BY-SA 4.0_
 
 * OSM_Geofabrik_greece_2015_09_10.shp.zip: _Πρωτογενή δεδομένα OSM από το Geofabrik (ODbL 1.0)_
-* Roads_corrected_ggrs87_attiki.7z: _Διορθωμένοι άξονες Αττικής σε ΕΓΣΑ'87 (ODbL 1.0)_
-* Roads_corrected_wgs84_attiki.7z: _Διορθωμένοι άξονες Αττικής σε WGS'84 (ODbL 1.0)_
+* Roads_corrected_ggrs87_attiki.7z: _Διορθωμένοι άξονες οδικού δικτύου Αττικής σε ΕΓΣΑ'87 (ODbL 1.0)_
+* Roads_corrected_wgs84_attiki.7z: _Διορθωμένοι άξονες οδικού δικτύου Αττικής σε WGS'84 (ODbL 1.0)_
 * Script_Convert_Greek_to_Latin_ELOT743.7z: _Custom script "Convert Greek to Latin (ELOT743)" για QGIS με οδηγίες εγκατάστασης & χρήσης (EUPL 1.1)_
 
 Οι εργασίες έγιναν μέσα σε περιβάλλον [QGIS](http://www.qgis.org/), ελεύθερου open-source λογισμικού, ελαχιστοποιώντας κατά το δυνατόν τη χειρωνακτική εργασία. Βελτιστοποίηση της κατηγοριοποίησης έγινε για όλα τα τόξα συνδέσεων (_Rform = '9', '12'_) καθώς και για τις κεντρικότερες κατηγορίες του οδικού δικτύου (_Rclass = '1', '2', '3', '4'_).
