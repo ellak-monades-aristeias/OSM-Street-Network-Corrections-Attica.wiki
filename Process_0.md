@@ -9,3 +9,7 @@
 3. ξεχωριστά για τα script      kai gia kathe anafora tvn REPORTS
 
 [Επόμενο: 1. Προμήθεια Δεδομένων OSM - Γενικά](Process_1)
+
+***
+
+Επιστροφή στην [Αρχική Σελίδα](Home).
