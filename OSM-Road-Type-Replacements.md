@@ -9,3 +9,27 @@
 |primary_link        |     3    |    9    |    1    |     0     |
 |secondary           |     4    |         |    1    |     0     |
 |secondary_link      |     4    |    9    |    1    |     0     |
+|tertiary            |     5    |         |    1    |     0     |
+|tertiary_link       |     5    |    9    |    1    |     0     |
+|unclassified        |     6    |         |    1    |     0     |
+|residential         |     8    |    3    |    1    |     0     |
+|living_street       |     8    |    8    |    1    |     0     |
+|road                |     8    |    3    |    1    |     0     |
+|service             |     8    |    3    |    1    |     2     |
+|services            |     8    |    3    |    1    |     0     |
+|roundabout          |     8    |    4    |    1    |     0     |
+|mini_roundabout     |     8    |    4    |    1    |     0     |
+|rest_area           |     8    |   11    |    1    |     0     |
+|passing_place       |     8    |   11    |    1    |     0     |
+|tour                |     8    |   13    |    1    |     0     |
+|track               |     8    |   17    |    9    |     0     |
+|pedestrian          |     8    |    5    |    3    |     0     |
+|pedestrian; resi    |     8    |    5    |    3    |     0     |
+|crossing            |     8    |    5    |    1    |     0     |
+|steps               |     8    |    6    |    3    |     0     |
+|elevator            |     8    |    6    |    8    |     0     |
+|platform            |     8    |    5    |    4    |     0     |
+|path                |     8    |   19    |    9    |     0     |
+|footway             |     8    |   19    |    9    |     0     |
+|footpath            |     8    |   19    |    9    |     0     |
+|cycleway            |     8    |   14    |    1    |     0     |
