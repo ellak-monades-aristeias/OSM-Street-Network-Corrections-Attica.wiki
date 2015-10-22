@@ -1,3 +1,15 @@
+* OSM_Street_Network_Corrections_Reports.7z:
+  * Διαδικασία_ Διορθώσεων_ OSM_QGIS.pdf: _Λεπτομερής καταγραφή διαδικασίας & εργασιών_
+  * OSM_Field_Metadata.pdf: _Στοιχεία των πεδίων περιγραφικών χαρακτηριστικών_
+  * OSM_Road_Type_Replacements.pdf: _Πίνακας αντικατάστασης του πεδίου "Type" σε μορφή pdf_
+  * OSM_Road_Type_Replacements.dbf: _Πίνακας αντικατάστασης του πεδίου "Type" σε μορφή dbf_
+  * Roads_qgis_proposed_style_for_rclass.qml: _Προτεινόμενο style για τους οδικούς άξονες στο QGIS_
+
+       Τα παραπάνω αρχεία δημοσιεύονται υπό την άδεια: _CC-BY-SA 4.0_
+
+
+
+
 |    **OSM Type**    |**Rclass**|**Rform**|**Rpave**|**Raccess**|
 |:-------------------|:--------:|:-------:|:-------:|:---------:|
 |motorway            |     1    |    1    |    1    |     0     |
