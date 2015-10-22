@@ -6,7 +6,7 @@
 **Οδηγίες εγκατάστασης (σε Windows):**
 
 
-1. Πλοηγηθείτε στον φάκελλο: C:\Users\User1\.qgis2\processing\scripts, όπου "User1" το όνομα Χρήστη των Windows.
+1. Πλοηγηθείτε στον φάκελλο: C:\Users\User1\\\.qgis2\processing\scripts, όπου "User1" το όνομα Χρήστη των Windows.
    Εναλλακτικά, μπορείτε να εντοπίσετε αυτόν τον φάκελλο ως εξής:
 
    α. Προσθέστε ένα έτοιμο script του QGIS: Processing Toolbox (Advanced Interface) \ Scripts \ Tools \ Get scripts from on-line scripts collection.
@@ -21,7 +21,7 @@
 3. Ανοίξτε με έναν διορθωτή κειμένου κατάλληλο για script editing (π.χ. Notepad++, Pythonwin) το αρχείο
    "Convert_Greek_to_Latin_ELOT743.py" και στην γραμμή 28 θέστε την διαδρομή που εντοπίσατε:
 
-   theModulePath = "C:\\\Users\\\User1\\\.qgis2\\\processing\\\scripts"
+   theModulePath = "C:\\\Users\\\User1\\\\.qgis2\\\processing\\\scripts"
 
    Η διαδρομή αυτή χρειάζεται για τον εντοπισμό του module "icpyqg" (οι διπλές κάθετοι "\\\" απαιτούνται από την Python).
 
@@ -33,6 +33,7 @@
 
 
 **Παρατηρήσεις:**
+
 α. Το script αυτό επιδρά στις επιλεγμένες εγγραφές του πίνακα. Αν δεν υπάρχουν επιλεγμένες εγγραφές, τότε επιδρά σε όλες.
 
 β. Ο Script Editor του Processing Toolbox (δεξί κλικ \ Edit script) δεν αποθηκεύει σωστά τους ελληνικούς χαρακτήρες. Εάν το script περιέχει ελληνικούς χαρακτήρες (π.χ. το "icpyqg.py"), τότε μην το επεξεργάζεστε με αυτόν τον editor, αλλά με άλλον κατάλληλο για script editing (π.χ. Notepad++, Pythonwin) ή με τον editor της Python Console του QGIS.
