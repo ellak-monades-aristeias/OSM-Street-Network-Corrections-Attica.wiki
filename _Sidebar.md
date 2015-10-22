@@ -11,5 +11,6 @@
 * Βοηθητικοί Πίνακες - Scripts
   * [Περιγραφή πεδίων οδικού δικτύου OSM](OSM Field Metadata)
   * [Πίνακας αντικατάστασης πεδίου "Type"](OSM Road Type Replacements)
+  * [Script Convert Greek to Latin](Script Convert Greek to Latin)
 * [Στοιχεία Επικοινωνίας](Contact)
 * [Χρονοδιάγραμμα](Timetable)
