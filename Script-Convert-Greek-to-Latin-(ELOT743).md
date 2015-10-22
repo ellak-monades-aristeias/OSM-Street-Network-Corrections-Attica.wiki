@@ -38,6 +38,8 @@
 
 β. Ο Script Editor του Processing Toolbox (δεξί κλικ \ Edit script) δεν αποθηκεύει σωστά τους ελληνικούς χαρακτήρες. Εάν το script περιέχει ελληνικούς χαρακτήρες (π.χ. το "icpyqg.py"), τότε μην το επεξεργάζεστε με αυτόν τον editor, αλλά με άλλον κατάλληλο για script editing (π.χ. Notepad++, Pythonwin) ή με τον editor της Python Console του QGIS.
 
+γ. Το script και όλα τα συνοδευτικά του αρχεία βρίσκονται στο archive: _Script_Convert_Greek_to_Latin_ELOT743.7z_
+
 ***
 
 Επιστροφή στην [Διαδικασία Διορθώσεων](Process Overview).
