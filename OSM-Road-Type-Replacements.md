@@ -1,6 +1,4 @@
-* Ο παρακάτω πίνακας διατίθεται και σε μορφές pdf και dbf εντός του αρχείου OSM_Street_Network_Corrections_Reports.7z:
-  * OSM_Road_Type_Replacements.pdf: _Πίνακας αντικατάστασης του πεδίου "Type" σε μορφή pdf_
-  * OSM_Road_Type_Replacements.dbf: _Πίνακας αντικατάστασης του πεδίου "Type" σε μορφή dbf_
+###Πίνακας αντικατάστασης πεδίου "Type"
 
 |    **OSM Type**    |**Rclass**|**Rform**|**Rpave**|**Raccess**|
 |:-------------------|:--------:|:-------:|:-------:|:---------:|
@@ -48,3 +46,9 @@
 |construction        |     9    |         |         |     9     |
 |abandonded          |     9    |         |         |     9     |
 |proposed            |     9    |         |         |     9     |
+
+Ο πίνακας αντικατάστασης του πεδίου "Type" διατίθεται και σε μορφές pdf και dbf:
+
+Archive: OSM_Street_Network_Corrections_Reports.7z:
+  * OSM_Road_Type_Replacements.pdf
+  * OSM_Road_Type_Replacements.dbf
