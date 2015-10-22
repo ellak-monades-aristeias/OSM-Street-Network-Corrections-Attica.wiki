@@ -33,3 +33,14 @@
 |footway             |     8    |   19    |    9    |     0     |
 |footpath            |     8    |   19    |    9    |     0     |
 |cycleway            |     8    |   14    |    1    |     0     |
+|raceway             |     8    |    3    |    1    |     2     |
+|bus_stop            |     8    |    3    |    1    |     0     |
+|citywalls           |     8    |    5    |    3    |     0     |
+|bridleway           |     8    |   19    |    9    |     0     |
+|bridge              |     8    |    3    |    1    |     0     |
+|yes                 |     8    |    3    |    1    |     0     |
+|fairway             |     8    |   20    |         |     0     |
+|seaway              |     8    |   20    |         |     0     |
+|construction        |     9    |         |         |     9     |
+|abandonded          |     9    |         |         |     9     |
+|proposed            |     9    |         |         |     9     |
