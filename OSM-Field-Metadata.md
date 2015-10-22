@@ -12,6 +12,4 @@
 
 
 Ο πίνακας περιγραφής των πεδίων διατίθεται και σε μορφή pdf:
-
-Archive: OSM_Street_Network_Corrections_Reports.7z:
-  * OSM_Field_Metadata.pdf
+  * OSM_Field_Metadata.pdf (OSM_Street_Network_Corrections_Reports.7z)
