@@ -16,7 +16,7 @@
  * [7. Ποιοτικοί Έλεγχοι / Συστήματα Γεωγραφικής Αναφοράς](Process 7)
 
 **Υποστηρικτικά δεδομένα & scripts:**
-  * [Περιγραφή πεδίων οδικού δικτύου OSM](OSM Field Metadata)
+  * [Περιγραφή πεδίων οδικού δικτύου (OSM Field Metadata)](OSM Field Metadata)
   * [Πίνακας αντικατάστασης πεδίου "Type"](OSM Road Type Replacements)
   * [Script Convert Greek to Latin (ELOT743)](Script Convert Greek to Latin (ELOT743))
 
