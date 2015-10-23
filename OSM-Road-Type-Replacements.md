@@ -48,8 +48,10 @@
 |proposed            |     9    |         |         |     9     |
 
 Ο πίνακας αντικατάστασης του πεδίου "Type" διατίθεται και σε μορφές pdf και dbf:
-  * OSM_Road_Type_Replacements.pdf (OSM_Street_Network_Corrections_Reports.7z)
-  * OSM_Road_Type_Replacements.dbf (OSM_Street_Network_Corrections_Reports.7z)
+  * OSM_Road_Type_Replacements.pdf
+  * OSM_Road_Type_Replacements.dbf
+
+Τα παραπάνω αρχεία βρίσκονται στο archive: _OSM_Street_Network_Corrections_Reports.7z_
 
 ***
 
