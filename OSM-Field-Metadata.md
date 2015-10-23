@@ -68,6 +68,7 @@
 
 Ο πίνακας περιγραφής των πεδίων διατίθεται και σε μορφή pdf με περισσότερες λεπτομέρειες:
   * OSM_Field_Metadata.pdf
+
 Το αρχείο αυτό βρίσκεται στο archive: _OSM_Street_Network_Corrections_Reports.7z_
 
 ***
