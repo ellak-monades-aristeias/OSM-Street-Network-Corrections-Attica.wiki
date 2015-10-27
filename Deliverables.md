@@ -6,7 +6,6 @@
 
 |       |                          **Παραδοτέο**                            |**URL**|
 |:-----:|:------------------------------------------------------------------|:-----:|
-|   1   |Καταγραφή διαδικασιών|https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/OSM_Street_Network_Corrections_Reports.7z|
 |   2   |Scripts παραμετροποίησης|https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/Script_Convert_Greek_to_Latin_ELOT743.7z|
 |   3   |Shapefile Αττικής σε WGS'84|https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/roads_corrected_wgs84_attiki.7z|
 |   4   |Shapefile Αττικής σε ΕΓΣΑ'87|https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/roads_corrected_ggrs87_attiki.7z|
@@ -17,9 +16,9 @@
 
 
 
-* Περιεχόμενα **OSM_Street_Network_Corrections_Reports.7z**:
+* Περιεχόμενα Archive [**OSM_Street_Network_Corrections_Reports.7z**](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/OSM_Street_Network_Corrections_Reports.7z):
 
-|           **Αρχείο**             |**Περιγραφή**|
+|     **Περιεχόμενο Αρχείο**       |**Περιγραφή**|
 |:--------------------------------:|:-----------:|
 |Διαδικασία_Διορθώσεων_OSM_QGIS.pdf|_Πλήρης καταγραφή διαδικασίας & εργασιών για developers και χρήστες που ενδιαφέρονται να την εφαρμόσουν, τροποποιήσουν, επεκτείνουν κλπ._|
 
