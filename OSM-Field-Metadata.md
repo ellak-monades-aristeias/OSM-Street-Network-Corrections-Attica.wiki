@@ -69,7 +69,7 @@
 Ο πίνακας περιγραφής των πεδίων διατίθεται και σε μορφή pdf με περισσότερες λεπτομέρειες:
   * OSM_Field_Metadata.pdf
 
-Το αρχείο αυτό βρίσκεται στο archive: _OSM_Street_Network_Corrections_Reports.7z_
+Το αρχείο αυτό βρίσκεται στο archive: [_OSM_Street_Network_Corrections_Reports.7z_](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/OSM_Street_Network_Corrections_Reports.7z)
 
 ***
 
