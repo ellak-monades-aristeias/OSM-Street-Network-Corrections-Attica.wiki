@@ -1,8 +1,29 @@
 ###Παραδοτέα Αρχεία
 Μπορείτε να [κατεβάσετε και από Dropbox τα παραδοτέα αρχεία](https://www.dropbox.com/sh/gnx81f1zytrbfdq/AACqHRXdpPdOy_GUzlT91JXGa?dl=0) του έργου "Επεξεργασία δεδομένων του OpenStreetMap Project για χρήση από εφαρμογές GIS - Μέρος Α' Πιλοτική Εφαρμογή στην Περιφέρεια Αττικής (πλην Νήσων)" (_ορισμένα αρχεία λόγω του μεγέθους τους δεν στάθηκε δυνατόν να ανέβουν στο repository του έργου_):
 
-* OSM_Street_Network_Corrections_Reports.7z:
-  * Διαδικασία_ Διορθώσεων_ OSM_QGIS.pdf: _Πλήρης καταγραφή διαδικασίας & εργασιών για developers και χρήστες που ενδιαφέρονται να την εφαρμόσουν, τροποποιήσουν, επεκτείνουν κλπ._
+
+
+
+|       |                          **Παραδοτέο**                            |**URL**|
+|:-----:|:------------------------------------------------------------------|:-----:|
+|   1   |Καταγραφή διαδικασιών|https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/OSM_Street_Network_Corrections_Reports.7z|
+|   2   |Scripts παραμετροποίησης|https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/Script_Convert_Greek_to_Latin_ELOT743.7z|
+|   3   |Shapefile Αττικής σε WGS'84|https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/roads_corrected_wgs84_attiki.7z|
+|   4   |Shapefile Αττικής σε ΕΓΣΑ'87|https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/roads_corrected_ggrs87_attiki.7z|
+
+
+
+
+
+
+
+* Περιεχόμενα **OSM_Street_Network_Corrections_Reports.7z**:
+
+|           **Αρχείο**             |**Περιγραφή**|
+|:--------------------------------:|:-----------:|
+|Διαδικασία_Διορθώσεων_OSM_QGIS.pdf|_Πλήρης καταγραφή διαδικασίας & εργασιών για developers και χρήστες που ενδιαφέρονται να την εφαρμόσουν, τροποποιήσουν, επεκτείνουν κλπ._|
+
+
   * Διαδικασία_ Διορθώσεων_ OSM_Simple.pdf: _Συνοπτικές οδηγίες για απλούς χρήστες_
   * OSM_Field_Metadata.pdf: _Στοιχεία των πεδίων περιγραφικών χαρακτηριστικών_
   * OSM_Road_Type_Replacements.pdf: _Πίνακας αντικατάστασης του πεδίου "Type" σε μορφή pdf_
