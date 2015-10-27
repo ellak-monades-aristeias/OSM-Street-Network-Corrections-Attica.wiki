@@ -51,7 +51,7 @@
   * OSM_Road_Type_Replacements.pdf
   * OSM_Road_Type_Replacements.dbf
 
-Τα παραπάνω αρχεία βρίσκονται στο archive: _OSM_Street_Network_Corrections_Reports.7z_
+Τα παραπάνω αρχεία βρίσκονται στο archive: [_OSM_Street_Network_Corrections_Reports.7z_](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/OSM_Street_Network_Corrections_Reports.7z)
 
 ***
 
