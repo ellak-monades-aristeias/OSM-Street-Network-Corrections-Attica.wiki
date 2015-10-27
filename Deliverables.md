@@ -23,23 +23,11 @@
 
 * Περιεχόμενα των Shapefile Archives (δημοσιευόμενα υπό την άδεια _ODbL 1.0_):
 
-|              **Αρχείο**                |                       **Περιγραφή**                         |
-|:--------------------------------------:|:-----------------------------------------------------------:|
-|Roads_corrected_wgs84_attiki.7z         |Διορθωμένοι άξονες οδικού δικτύου Αττικής σε WGS'84          |
-|Roads_corrected_ggrs87_attiki.7z        |Διορθωμένοι άξονες οδικού δικτύου Αττικής σε ΕΓΣΑ'87         |
-|OSM_Geofabrik_greece_2015_09_10.shp.zip |Πρωτογενή δεδομένα OSM από το Geofabrik                      |
-
-
-|   3   |Shapefile Αττικής σε WGS'84|https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/roads_corrected_wgs84_attiki.7z|
-|   4   |Shapefile Αττικής σε ΕΓΣΑ'87|https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/roads_corrected_ggrs87_attiki.7z|
-
-
-
-
-
-
-
-
+|                    **Αρχείο**                     |                   **Περιγραφή**                     |
+|:-------------------------------------------------:|:---------------------------------------------------:|
+|[**Roads_corrected_wgs84_attiki.7z**](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/roads_corrected_wgs84_attiki.7z) |Διορθωμένοι άξονες οδικού δικτύου Αττικής σε WGS'84|
+|[**Roads_corrected_ggrs87_attiki.7z**](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/roads_corrected_ggrs87_attiki.7z)|Διορθωμένοι άξονες οδικού δικτύου Αττικής σε ΕΓΣΑ'87|
+|[**OSM_Geofabrik_greece_2015_09_10.shp.zip**]      |Πρωτογενή δεδομένα OSM από το Geofabrik|
 
 Σημειώνεται ότι το **τελικό παραδοτέο shapefile** διορθωμένων αξόνων του ελλαδικού χώρου **του έργου** "Επεξεργασία δεδομένων του OpenStreetMap Project για χρήση από εφαρμογές GIS - **ΜΕΡΟΣ Β’: Επέκταση στην υπόλοιπη Ελλάδα** ([OSM-Street-Network-Corrections-Greece](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Greece))", εμπεριέχει τα στοιχεία κάθε άλλου παραδοτέου shapefile τόσο του Μέρους Α' όσο και του Μέρους Β' και **προτείνεται η χρήση αυτού** έναντι των υπολοίπων.
 
