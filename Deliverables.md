@@ -29,14 +29,14 @@
 
 * Περιεχόμενα Archive [**Script_Convert_Greek_to_Latin_ELOT743.7z**](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/Script_Convert_Greek_to_Latin_ELOT743.7z) (δημοσιευόμενα υπό την άδεια _EUPL 1.1_):
 
-|        **Περιεχόμενο Αρχείο**          |**Περιγραφή**|
-|:--------------------------------------:|:-----------:|
-|Διαδικασία_Διορθώσεων_OSM_QGIS.pdf      ||
+|        **Περιεχόμενο Αρχείο**          |                       **Περιγραφή**                         |
+|:--------------------------------------:|:-----------------------------------------------------------:|
+|Convert_Greek_to_Latin_ELOT743.py       |Python script "Convert Greek to Latin (ELOT743)" για QGIS    |
+|Convert_Greek_to_Latin_ELOT743.py.help  |Αρχείο βοήθειας του script "Convert Greek to Latin (ELOT743)"|
+|icpyqg.py                               |Python module απαραίτητο για τη λειτουργία του script        |
+|Setup_Instructions.txt                  |Οδηγίες εγκατάστασης & χρήσης του script                     |
 
 
-
-
-* : _Custom script "Convert Greek to Latin (ELOT743)" για QGIS με οδηγίες εγκατάστασης & χρήσης (υπό την άδεια )_
 * OSM_Geofabrik_greece_2015_09_10.shp.zip: _Πρωτογενή δεδομένα OSM από το Geofabrik (υπό την άδεια ODbL 1.0)_
 * Roads_corrected_wgs84_attiki.7z: _Διορθωμένοι άξονες οδικού δικτύου Αττικής σε WGS'84 (υπό την άδεια ODbL 1.0)_
 * Roads_corrected_ggrs87_attiki.7z: _Διορθωμένοι άξονες οδικού δικτύου Αττικής σε ΕΓΣΑ'87 (υπό την άδεια ODbL 1.0)_
