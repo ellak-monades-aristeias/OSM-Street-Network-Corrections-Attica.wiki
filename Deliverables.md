@@ -1,7 +1,7 @@
 ###Παραδοτέα Αρχεία
 Μπορείτε να [κατεβάσετε και από Dropbox τα παραδοτέα αρχεία](https://www.dropbox.com/sh/gnx81f1zytrbfdq/AACqHRXdpPdOy_GUzlT91JXGa?dl=0) του έργου "Επεξεργασία δεδομένων του OpenStreetMap Project για χρήση από εφαρμογές GIS - Μέρος Α' Πιλοτική Εφαρμογή στην Περιφέρεια Αττικής (πλην Νήσων)" (_ορισμένα αρχεία λόγω του μεγέθους τους δεν στάθηκε δυνατόν να ανέβουν στο repository του έργου_):
 
-* Περιεχόμενα του Archive [**OSM_Street_Network_Corrections_Reports.7z**](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/OSM_Street_Network_Corrections_Reports.7z) (δημοσιευόμενα υπό την άδεια _CC-BY-SA 4.0_):
+* Περιεχόμενα του Archive [OSM_Street_Network_Corrections_Reports.7z](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/OSM_Street_Network_Corrections_Reports.7z) (δημοσιευόμενα υπό την άδεια _CC-BY-SA 4.0_):
 
 |        **Περιεχόμενο Αρχείο**          |**Περιγραφή**|
 |:--------------------------------------:|:-----------:|
@@ -12,7 +12,7 @@
 |OSM_Road_Type_Replacements.dbf          |Πίνακας αντικατάστασης του πεδίου "Type" σε μορφή dbf|
 |Roads_qgis_proposed_style_for_rclass.qml|Προτεινόμενο style για τους οδικούς άξονες στο QGIS|
 
-* Περιεχόμενα του Archive [**Script_Convert_Greek_to_Latin_ELOT743.7z**](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/Script_Convert_Greek_to_Latin_ELOT743.7z) (δημοσιευόμενα υπό την άδεια _EUPL 1.1_):
+* Περιεχόμενα του Archive [Script_Convert_Greek_to_Latin_ELOT743.7z](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/Script_Convert_Greek_to_Latin_ELOT743.7z) (δημοσιευόμενα υπό την άδεια _EUPL 1.1_):
 
 |        **Περιεχόμενο Αρχείο**          |                       **Περιγραφή**                         |
 |:--------------------------------------:|:-----------------------------------------------------------:|
@@ -25,9 +25,9 @@
 
 |                    **Αρχείο**                     |                   **Περιγραφή**                     |
 |:-------------------------------------------------:|:---------------------------------------------------:|
-|[**Roads_corrected_wgs84_attiki.7z**](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/roads_corrected_wgs84_attiki.7z) |Διορθωμένοι άξονες οδικού δικτύου Αττικής σε WGS'84|
-|[**Roads_corrected_ggrs87_attiki.7z**](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/roads_corrected_ggrs87_attiki.7z)|Διορθωμένοι άξονες οδικού δικτύου Αττικής σε ΕΓΣΑ'87|
-|[**OSM_Geofabrik_greece_2015_09_10.shp.zip**](https://www.dropbox.com/s/hudypgcm361fjta/OSM_Geofabrik_greece_2015_09_10.shp.zip?dl=0) |Πρωτογενή δεδομένα OSM από το Geofabrik|
+|[Roads_corrected_wgs84_attiki.7z](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/roads_corrected_wgs84_attiki.7z) |Διορθωμένοι άξονες οδικού δικτύου Αττικής σε WGS'84|
+|[Roads_corrected_ggrs87_attiki.7z](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/roads_corrected_ggrs87_attiki.7z)|Διορθωμένοι άξονες οδικού δικτύου Αττικής σε ΕΓΣΑ'87|
+|[OSM_Geofabrik_greece_2015_09_10.shp.zip](https://www.dropbox.com/s/hudypgcm361fjta/OSM_Geofabrik_greece_2015_09_10.shp.zip?dl=0) |Πρωτογενή δεδομένα OSM από το Geofabrik|
 
 Σημειώνεται ότι το **τελικό παραδοτέο shapefile** διορθωμένων αξόνων του ελλαδικού χώρου **του έργου** "Επεξεργασία δεδομένων του OpenStreetMap Project για χρήση από εφαρμογές GIS - **ΜΕΡΟΣ Β’: Επέκταση στην υπόλοιπη Ελλάδα** ([OSM-Street-Network-Corrections-Greece](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Greece))", εμπεριέχει τα στοιχεία κάθε άλλου παραδοτέου shapefile τόσο του Μέρους Α' όσο και του Μέρους Β' και **προτείνεται η χρήση αυτού** έναντι των υπολοίπων.
 
