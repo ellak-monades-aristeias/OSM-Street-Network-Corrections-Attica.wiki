@@ -6,7 +6,7 @@
 
 |       |                          **Παραδοτέο**                            |**URL**|
 |:-----:|:------------------------------------------------------------------|:-----:|
-|   2   |Scripts παραμετροποίησης|https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/Script_Convert_Greek_to_Latin_ELOT743.7z|
+|   2   |Scripts παραμετροποίησης||
 |   3   |Shapefile Αττικής σε WGS'84|https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/roads_corrected_wgs84_attiki.7z|
 |   4   |Shapefile Αττικής σε ΕΓΣΑ'87|https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/roads_corrected_ggrs87_attiki.7z|
 
@@ -21,14 +21,22 @@
 |        **Περιεχόμενο Αρχείο**          |**Περιγραφή**|
 |:--------------------------------------:|:-----------:|
 |Διαδικασία_Διορθώσεων_OSM_QGIS.pdf      |Πλήρης καταγραφή διαδικασίας & εργασιών για developers και χρήστες που ενδιαφέρονται να την εφαρμόσουν, τροποποιήσουν, επεκτείνουν κλπ.|
-|Διαδικασία_Διορθώσεων_OSM_Simple.pdf  |Συνοπτικές οδηγίες για απλούς χρήστες|
+|Διαδικασία_Διορθώσεων_OSM_Simple.pdf    |Συνοπτικές οδηγίες για απλούς χρήστες|
 |OSM_Field_Metadata.pdf                  |Στοιχεία των πεδίων περιγραφικών χαρακτηριστικών|
 |OSM_Road_Type_Replacements.pdf          |Πίνακας αντικατάστασης του πεδίου "Type" σε μορφή pdf|
 |OSM_Road_Type_Replacements.dbf          |Πίνακας αντικατάστασης του πεδίου "Type" σε μορφή dbf|
 |Roads_qgis_proposed_style_for_rclass.qml|Προτεινόμενο style για τους οδικούς άξονες στο QGIS|
 
+* Περιεχόμενα Archive [**Script_Convert_Greek_to_Latin_ELOT743.7z**](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/Script_Convert_Greek_to_Latin_ELOT743.7z) (δημοσιευόμενα υπό την άδεια _EUPL 1.1_):
 
-* Script_Convert_Greek_to_Latin_ELOT743.7z: _Custom script "Convert Greek to Latin (ELOT743)" για QGIS με οδηγίες εγκατάστασης & χρήσης (υπό την άδεια EUPL 1.1)_
+|        **Περιεχόμενο Αρχείο**          |**Περιγραφή**|
+|:--------------------------------------:|:-----------:|
+|Διαδικασία_Διορθώσεων_OSM_QGIS.pdf      ||
+
+
+
+
+* : _Custom script "Convert Greek to Latin (ELOT743)" για QGIS με οδηγίες εγκατάστασης & χρήσης (υπό την άδεια )_
 * OSM_Geofabrik_greece_2015_09_10.shp.zip: _Πρωτογενή δεδομένα OSM από το Geofabrik (υπό την άδεια ODbL 1.0)_
 * Roads_corrected_wgs84_attiki.7z: _Διορθωμένοι άξονες οδικού δικτύου Αττικής σε WGS'84 (υπό την άδεια ODbL 1.0)_
 * Roads_corrected_ggrs87_attiki.7z: _Διορθωμένοι άξονες οδικού δικτύου Αττικής σε ΕΓΣΑ'87 (υπό την άδεια ODbL 1.0)_
