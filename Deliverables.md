@@ -16,18 +16,17 @@
 
 
 
-* Περιεχόμενα Archive [**OSM_Street_Network_Corrections_Reports.7z**](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/OSM_Street_Network_Corrections_Reports.7z):
+* Περιεχόμενα Archive [**OSM_Street_Network_Corrections_Reports.7z**](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/OSM_Street_Network_Corrections_Reports.7z) (δημοσιευόμενα υπό την άδεια _CC-BY-SA 4.0_):
 
 |        **Περιεχόμενο Αρχείο**          |**Περιγραφή**|
 |:--------------------------------------:|:-----------:|
-|Διαδικασία_Διορθώσεων_OSM_QGIS.pdf      |_Πλήρης καταγραφή διαδικασίας & εργασιών για developers και χρήστες που ενδιαφέρονται να την εφαρμόσουν, τροποποιήσουν, επεκτείνουν κλπ._|
-|Διαδικασία_ Διορθώσεων_ OSM_Simple.pdf  |_Συνοπτικές οδηγίες για απλούς χρήστες_|
-|OSM_Field_Metadata.pdf                  |_Στοιχεία των πεδίων περιγραφικών χαρακτηριστικών_|
-|OSM_Road_Type_Replacements.pdf          |_Πίνακας αντικατάστασης του πεδίου "Type" σε μορφή pdf_|
-|OSM_Road_Type_Replacements.dbf          |_Πίνακας αντικατάστασης του πεδίου "Type" σε μορφή dbf_|
-|Roads_qgis_proposed_style_for_rclass.qml|_Προτεινόμενο style για τους οδικούς άξονες στο QGIS_|
+|Διαδικασία_Διορθώσεων_OSM_QGIS.pdf      |Πλήρης καταγραφή διαδικασίας & εργασιών για developers και χρήστες που ενδιαφέρονται να την εφαρμόσουν, τροποποιήσουν, επεκτείνουν κλπ.|
+|Διαδικασία_Διορθώσεων_OSM_Simple.pdf  |Συνοπτικές οδηγίες για απλούς χρήστες|
+|OSM_Field_Metadata.pdf                  |Στοιχεία των πεδίων περιγραφικών χαρακτηριστικών|
+|OSM_Road_Type_Replacements.pdf          |Πίνακας αντικατάστασης του πεδίου "Type" σε μορφή pdf|
+|OSM_Road_Type_Replacements.dbf          |Πίνακας αντικατάστασης του πεδίου "Type" σε μορφή dbf|
+|Roads_qgis_proposed_style_for_rclass.qml|Προτεινόμενο style για τους οδικούς άξονες στο QGIS|
 
-       Τα παραπάνω αρχεία δημοσιεύονται υπό την άδεια: _CC-BY-SA 4.0_
 
 * Script_Convert_Greek_to_Latin_ELOT743.7z: _Custom script "Convert Greek to Latin (ELOT743)" για QGIS με οδηγίες εγκατάστασης & χρήσης (υπό την άδεια EUPL 1.1)_
 * OSM_Geofabrik_greece_2015_09_10.shp.zip: _Πρωτογενή δεδομένα OSM από το Geofabrik (υπό την άδεια ODbL 1.0)_
