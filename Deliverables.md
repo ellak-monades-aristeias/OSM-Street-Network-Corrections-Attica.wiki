@@ -18,16 +18,14 @@
 
 * Περιεχόμενα Archive [**OSM_Street_Network_Corrections_Reports.7z**](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/OSM_Street_Network_Corrections_Reports.7z):
 
-|     **Περιεχόμενο Αρχείο**       |**Περιγραφή**|
-|:--------------------------------:|:-----------:|
-|Διαδικασία_Διορθώσεων_OSM_QGIS.pdf|_Πλήρης καταγραφή διαδικασίας & εργασιών για developers και χρήστες που ενδιαφέρονται να την εφαρμόσουν, τροποποιήσουν, επεκτείνουν κλπ._|
-
-
-  * Διαδικασία_ Διορθώσεων_ OSM_Simple.pdf: _Συνοπτικές οδηγίες για απλούς χρήστες_
-  * OSM_Field_Metadata.pdf: _Στοιχεία των πεδίων περιγραφικών χαρακτηριστικών_
-  * OSM_Road_Type_Replacements.pdf: _Πίνακας αντικατάστασης του πεδίου "Type" σε μορφή pdf_
-  * OSM_Road_Type_Replacements.dbf: _Πίνακας αντικατάστασης του πεδίου "Type" σε μορφή dbf_
-  * Roads_qgis_proposed_style_for_rclass.qml: _Προτεινόμενο style για τους οδικούς άξονες στο QGIS_
+|        **Περιεχόμενο Αρχείο**          |**Περιγραφή**|
+|:--------------------------------------:|:-----------:|
+|Διαδικασία_Διορθώσεων_OSM_QGIS.pdf      |_Πλήρης καταγραφή διαδικασίας & εργασιών για developers και χρήστες που ενδιαφέρονται να την εφαρμόσουν, τροποποιήσουν, επεκτείνουν κλπ._|
+|Διαδικασία_ Διορθώσεων_ OSM_Simple.pdf  |_Συνοπτικές οδηγίες για απλούς χρήστες_|
+|OSM_Field_Metadata.pdf                  |_Στοιχεία των πεδίων περιγραφικών χαρακτηριστικών_|
+|OSM_Road_Type_Replacements.pdf          |_Πίνακας αντικατάστασης του πεδίου "Type" σε μορφή pdf_|
+|OSM_Road_Type_Replacements.dbf          |_Πίνακας αντικατάστασης του πεδίου "Type" σε μορφή dbf_|
+|Roads_qgis_proposed_style_for_rclass.qml|_Προτεινόμενο style για τους οδικούς άξονες στο QGIS_|
 
        Τα παραπάνω αρχεία δημοσιεύονται υπό την άδεια: _CC-BY-SA 4.0_
 
