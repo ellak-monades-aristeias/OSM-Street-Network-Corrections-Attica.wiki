@@ -27,7 +27,7 @@
 |:-------------------------------------------------:|:---------------------------------------------------:|
 |[**Roads_corrected_wgs84_attiki.7z**](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/roads_corrected_wgs84_attiki.7z) |Διορθωμένοι άξονες οδικού δικτύου Αττικής σε WGS'84|
 |[**Roads_corrected_ggrs87_attiki.7z**](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/blob/master/roads_corrected_ggrs87_attiki.7z)|Διορθωμένοι άξονες οδικού δικτύου Αττικής σε ΕΓΣΑ'87|
-|[**OSM_Geofabrik_greece_2015_09_10.shp.zip**]      |Πρωτογενή δεδομένα OSM από το Geofabrik|
+|[**OSM_Geofabrik_greece_2015_09_10.shp.zip**](https://www.dropbox.com/s/hudypgcm361fjta/OSM_Geofabrik_greece_2015_09_10.shp.zip?dl=0) |Πρωτογενή δεδομένα OSM από το Geofabrik|
 
 Σημειώνεται ότι το **τελικό παραδοτέο shapefile** διορθωμένων αξόνων του ελλαδικού χώρου **του έργου** "Επεξεργασία δεδομένων του OpenStreetMap Project για χρήση από εφαρμογές GIS - **ΜΕΡΟΣ Β’: Επέκταση στην υπόλοιπη Ελλάδα** ([OSM-Street-Network-Corrections-Greece](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Greece))", εμπεριέχει τα στοιχεία κάθε άλλου παραδοτέου shapefile τόσο του Μέρους Α' όσο και του Μέρους Β' και **προτείνεται η χρήση αυτού** έναντι των υπολοίπων.
 
